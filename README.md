@@ -1,5 +1,3 @@
-<div align="center">
-
 # 🀄 Mandarin Level 3 · 初级华语（三）
 
 **Study page and mock tests for Introductory Mandarin 3 (TMC501), Lessons 1–6**
@@ -10,7 +8,6 @@
 
 🎭 [Role-play script: 菲菲生病了！Feifei Is Sick!](https://nurinirdnz.github.io/mandarin-lesson-3/mandarin_script.html)
 
-</div>
 
 ---
 
@@ -48,10 +45,6 @@
 
 ---
 
-<div align="center">
-
 Content based on *Bahasa Mandarin Permulaan 3 · Introductory Mandarin 3* (Penerbit UiTM).
 
 **加油！Jiāyóu!** 💪
-
-</div>
