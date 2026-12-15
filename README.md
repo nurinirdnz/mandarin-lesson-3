@@ -6,8 +6,6 @@
 
 ## ▶️ [**Open the study page**](https://nurinirdnz.github.io/mandarin-lesson-3/mandarin_writing_study.html)
 
-🎭 [Role-play script: 菲菲生病了！Feifei Is Sick!](https://nurinirdnz.github.io/mandarin-lesson-3/mandarin_script.html)
-
 
 ---
 
